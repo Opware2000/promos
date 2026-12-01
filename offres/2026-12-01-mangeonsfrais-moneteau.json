@@ -1,0 +1,24 @@
+{
+  "source": {
+    "enseigne": "Mangeons Frais",
+    "magasin": "Moneteau",
+    "url": "https://www.mangeonsfrais.com/nos-promos/",
+    "lecture": "affichettes transcrites une à une (aucun texte sur la page)",
+    "recupere_le": "2026-12-01T06:31:21+01:00"
+  },
+  "jauge": {
+    "affichettes": 8,
+    "affichettes_lues": 0,
+    "affichettes_non_lues": [
+      "PROMO-INTERNET-3011268.jpg",
+      "PROMO-INTERNET-3011267.jpg",
+      "PROMO-INTERNET-3011266.jpg",
+      "PROMO-INTERNET-3011265.jpg",
+      "PROMO-INTERNET-3011264.jpg",
+      "PROMO-INTERNET-3011263.jpg",
+      "PROMO-INTERNET-3011262.jpg",
+      "PROMO-INTERNET-301126.jpg"
+    ]
+  },
+  "offres": []
+}
